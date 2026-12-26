@@ -507,7 +507,7 @@ Or register a new account through the application.
 
 ## 👩‍💻 Developed By
 
-**Anshika Reddy** - College Project
+**Sai Deeskhith Reddy** - College Project
 
 ---
 
